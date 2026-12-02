@@ -24,6 +24,10 @@
     <link rel="stylesheet" href="/pages.css">
     <style>
         .lede { max-width: 22ch; }
+        .lede a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.14em;
+                  transition: color 0.2s; }
+        .lede a:focus-visible { color: var(--sig); }
+        @media (hover: hover) { .lede a:hover { color: var(--sig); } }
         .credit { margin: clamp(20px, 3.4vh, 34px) 0 clamp(40px, 9vh, 92px); line-height: 2.1; }
 
         .call { border-top: 1px solid var(--rule); padding-top: clamp(34px, 7vh, 70px); }
@@ -74,7 +78,7 @@
 <div class="wrap">
     <h1 data-arrive>Studio<span class="slash">/</span>About<em>.</em></h1>
 
-    <p class="lede">The visual side of Audiospatials. Album art, motion and stills, for music and beyond.</p>
+    <p class="lede">The visual side of <a href="https://www.audiospatials.com/" rel="noopener" target="_blank">Audiospatials</a>. Album art, motion and stills, for music and beyond.</p>
 
     <p class="credit label">Gregor Egan, Los Angeles<br>Hunter Bowersmith, Santa Cruz</p>
 
